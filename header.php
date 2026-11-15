@@ -96,7 +96,9 @@ $shoppingcart_settings = shoppingcart_get_theme_options(); ?>
 								</div> <!-- end #search-box -->
 								<?php
 
-								do_action('shoppingcart_cart_wishlist_icon_display'); ?>
+								do_action('shoppingcart_cart_wishlist_icon_display'); 
+								
+								?>
 							</div> <!-- end .header-right -->
 						</div><!-- end .wrap -->
 					</div><!-- end #site-branding -->

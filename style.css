@@ -29,8 +29,8 @@ ul.product_list_widget li {
 
 .shoppingcart-grid-widget-wrap.five-column-grid {
    display: grid !important;
-   grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-   gap: 10px;
+   grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+   gap: 25px;
    padding: 20px
 }
 
@@ -53,9 +53,30 @@ ul.product_list_widget li {
 /*?#################################### */
 
 @media (max-width: 768px) {
-  .top-bar {
-    margin: 0;
-    padding: 5px 0;
-    display: none;
-  }
+   .top-bar {
+      margin: 0;
+      padding: 5px 0;
+      display: none;
+   }
+}
+
+/*? removing wishlist number from header */
+/*?#################################### */
+
+span.wl-counter {
+   display: none;
+}
+
+.wc-block-cart-item__quantity .wc-block-cart-item__remove-link {
+   overflow: hidden;
+}
+/*? single product add to cart */
+/*?#################################### */
+.woocommerce .quantity .qty {
+   height: 40px;
+   color: green;
+
+}
+.woocommerce div.product form.cart .button {
+padding: 13px;
 }
