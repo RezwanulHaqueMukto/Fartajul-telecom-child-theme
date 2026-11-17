@@ -80,3 +80,46 @@ span.wl-counter {
 .woocommerce div.product form.cart .button {
 padding: 13px;
 }
+/*? wpfLoader loader remove */
+/*?#################################### */
+.wpfLoaderLayout,
+.woobewoo-filter-loader {
+    display: none !important;
+}
+/*? shop page border radius */
+/*?#################################### */
+
+.products.columns-4 li {
+border-radius: 15px !important;
+}
+
+/*? product page border radious */
+/*?#################################### */
+
+#wpfwoofilterswidget-2 , #woocommerce_product_categories-1,#woocommerce_products-2,#woocommerce_product_tag_cloud-1{
+  border-radius: 15px;
+  color: green !important;
+}
+/*?  spproduct page border radious */
+/*?#################################### */
+.woocommerce nav.woocommerce-pagination
+ {
+    margin-bottom: 40px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: green !important;
+}
+.ui-slider-horizontal .ui-slider-range
+
+ {
+    background: #7ab07a !important;
+}
+.ui-slider-horizontal .ui-slider-handle
+ {
+    top: -.3em;
+    margin-left: -.6em;
+    border-radius: 17px !important;
+    background: rgb(51, 177, 51) !important;
+}
