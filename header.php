@@ -91,13 +91,14 @@ $shoppingcart_settings = shoppingcart_get_theme_options(); ?>
 
 							<div class="header-right">
 
-								<div id="search-box" class="clearfix">
-									<?php echo do_shortcode('[fibosearch]'); ?>
-								</div> <!-- end #search-box -->
+								<!-- end #search-box -->
 								<?php
 
-								do_action('shoppingcart_cart_wishlist_icon_display'); 
-								
+								do_action('shoppingcart_cart_wishlist_icon_display');
+
+								?>
+								<?php
+
 								?>
 							</div> <!-- end .header-right -->
 						</div><!-- end .wrap -->
@@ -106,7 +107,7 @@ $shoppingcart_settings = shoppingcart_get_theme_options(); ?>
 
 					<!-- Main Header============================================= -->
 					<div id="sticky-header" class="clearfix">
-						<div class="wrap">
+						<div class="wrap menu-flex ">
 							<div class="main-header clearfix">
 
 								<!-- Main Nav ============================================= -->
@@ -164,14 +165,20 @@ $shoppingcart_settings = shoppingcart_get_theme_options(); ?>
 											</button><!-- end .menu-toggle -->
 										<?php wp_page_menu(array('menu_class' => 'menu', 'items_wrap'     => '<ul id="primary-menu" class="menu nav-menu">%3$s</ul>'));
 										} ?>
+
 									</nav> <!-- end #site-navigation -->
 
 								<?php } ?>
 								<div class="header-right">
 									<?php do_action('shoppingcart_cart_wishlist_icon_display'); ?>
+									
 								</div> <!-- end .header-right -->
+								<div class="fibo-mobile-display">	<?php echo do_shortcode('[fibosearch]');
 
+								?></div>
+								
 							</div> <!-- end .main-header -->
+						
 						</div> <!-- end .wrap -->
 					</div> <!-- end #sticky-header -->
 					<?php if (has_nav_menu('catalog-menu')) { ?>

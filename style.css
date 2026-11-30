@@ -11,6 +11,13 @@ Author URI: https://www.linkedin.com/in/mohammad-rezwanul-haque-mukto/
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 */
 
+
+/*? ####### titles styles ###### */
+/*?#################################### */
+
+.product-widget-wrap .widget-title {
+  text-align: center !important;
+}
 /*? ####### fixing searchbar###### */
 /*?#################################### */
 
@@ -52,7 +59,7 @@ ul.product_list_widget li {
 /*? removing top navigation from mobile view */
 /*?#################################### */
 
-@media (max-width: 768px) {
+@media (max-width: 800px) {
    .top-bar {
       margin: 0;
       padding: 5px 0;
@@ -70,6 +77,7 @@ span.wl-counter {
 .wc-block-cart-item__quantity .wc-block-cart-item__remove-link {
    overflow: hidden;
 }
+
 /*? single product add to cart */
 /*?#################################### */
 .woocommerce .quantity .qty {
@@ -77,49 +85,108 @@ span.wl-counter {
    color: green;
 
 }
+
 .woocommerce div.product form.cart .button {
-padding: 13px;
+   padding: 13px;
 }
+
 /*? wpfLoader loader remove */
 /*?#################################### */
 .wpfLoaderLayout,
 .woobewoo-filter-loader {
-    display: none !important;
+   display: none !important;
 }
+
 /*? shop page border radius */
 /*?#################################### */
 
 .products.columns-4 li {
-border-radius: 15px !important;
+   border-radius: 15px !important;
 }
 
 /*? product page border radious */
 /*?#################################### */
 
-#wpfwoofilterswidget-2 , #woocommerce_product_categories-1,#woocommerce_products-2,#woocommerce_product_tag_cloud-1{
-  border-radius: 15px;
-  color: green !important;
+#wpfwoofilterswidget-2,
+#woocommerce_product_categories-1,
+#woocommerce_products-2,
+#woocommerce_product_tag_cloud-1 {
+   border-radius: 15px;
+   color: green !important;
 }
+
 /*?  spproduct page border radious */
 /*?#################################### */
-.woocommerce nav.woocommerce-pagination
- {
-    margin-bottom: 40px;
-    width: 100%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+.woocommerce nav.woocommerce-pagination {
+   margin-bottom: 40px;
+   width: 100%;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   color: green !important;
+}
+
+.ui-slider-horizontal .ui-slider-range {
+   background: #7ab07a !important;
+}
+
+.ui-slider-horizontal .ui-slider-handle {
+   top: -.3em;
+   margin-left: -.6em;
+   border-radius: 17px !important;
+   background: rgb(51, 177, 51) !important;
+}
+
+/*? fixing sticky mobile nav  */
+/*?#################################### */
+
+.fibo-mobile-display {
+   display: none;
+}
+
+@media (max-width: 767px) {
+   /*? for fibo search in mobile view */
+   /*?#################################### */
+
+   .fibo-mobile-display {
+      display: inline-block;
+   }
+
+   .menu-toggle {
+      display: none !important;
+   }
+
+   .menu-flex {
+      display: flex;
+   }
+
+   .main-header.clearfix {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: 100%;
+   }
+
+}
+
+@media only screen and (max-width: 767px) {
+   #site-branding,
+   .header-right {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+   }
+} 
+/*? fkcart floating toggler  position fix*/
+/*?#################################### */
+
+#fkcart-floating-toggler {
+
+    bottom: 100px !important;
     color: green !important;
 }
-.ui-slider-horizontal .ui-slider-range
-
- {
-    background: #7ab07a !important;
-}
-.ui-slider-horizontal .ui-slider-handle
- {
-    top: -.3em;
-    margin-left: -.6em;
-    border-radius: 17px !important;
-    background: rgb(51, 177, 51) !important;
+/*? mobile navigation icon*/
+/*?#################################### */
+.wp-bottom-menu-icon-wrapper i {
+color: #429760 !important;
 }

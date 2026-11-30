@@ -45,3 +45,60 @@ jQuery(function ($) {
 .quantity input.qty::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
 </style>
 <?php });
+
+//? add mobile sticky header 
+//? ##################################
+
+/**
+ * Sticky header after 400px scroll - tablet & mobile only.
+ */
+add_action( 'wp_head', function () { ?>
+	<style id="sticky-400-css">
+		@media (max-width: 1024px) {
+			#sticky-header {
+				position: relative !important;
+				top: auto !important;
+				width: 100% !important;
+			}
+			#sticky-header.is-fixed {
+				position: fixed !important;
+				top: 0 !important;
+				left: 0;
+				right: 0;
+				z-index: 9999;
+				background: #fff; /* match your header color */
+				box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+			}
+			.admin-bar #sticky-header.is-fixed { top: 46px !important; }
+		}
+	</style>
+<?php } );
+
+add_action( 'wp_footer', function () { ?>
+	<script id="sticky-400-js">
+	jQuery(function ($) {
+		var $header   = $('#sticky-header');
+		var threshold = 350;
+		var maxWidth  = 1024;
+
+		if (!$header.length) return;
+
+		function toggleSticky() {
+			var $wrapper = $header.parent();
+			var active   = window.innerWidth <= maxWidth;
+			var scrolled = $(window).scrollTop() > threshold;
+
+			if (active && scrolled && !$header.hasClass('is-fixed')) {
+				$wrapper.css('height', $header.outerHeight());
+				$header.addClass('is-fixed');
+			} else if ((!active || !scrolled) && $header.hasClass('is-fixed')) {
+				$header.removeClass('is-fixed');
+				$wrapper.css('height', '');
+			}
+		}
+
+		$(window).on('scroll resize', toggleSticky);
+		toggleSticky();
+	});
+	</script>
+<?php }, 99 );
